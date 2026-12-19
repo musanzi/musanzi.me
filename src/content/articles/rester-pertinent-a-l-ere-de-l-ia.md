@@ -34,8 +34,6 @@ Entre les deux, une seule chose a changé : la confiance.
 
 Je l'ai vu dans mes propres tarifs. Au début, je demandais 500 $ et j'avais peur de les encaisser avant la fin du projet. Aujourd'hui, je demande 1 000 $, payés avant de commencer, et je dors sans cauchemars. Plus je livrais, plus j'osais demander.
 
-Les développeurs eux-mêmes ne font pas confiance à l'IA pour les décisions qui comptent : selon le Stack Overflow Developer Survey 2026, seuls 6,6 % le feraient pour une décision importante. Ceux qui nous paient non plus. Ils veulent quelqu'un qui répond de ce qui est livré.
-
 ![Pendant la session : « Plus je livrais, plus j'osais demander », de 500 $ à 1 000 $.](./images/devfest-2026-confiance-prix.jpg)
 
 ## La confiance se construit à deux niveaux
@@ -49,19 +47,6 @@ Les développeurs eux-mêmes ne font pas confiance à l'IA pour les décisions q
 - **Curiosité** : poser des questions, proposer mieux.
 - **Relations** : être facile à vivre en équipe.
 
-## Un script utile m'a ouvert les portes du KBM
+## Y a-t-il encore de l'espoir pour le développeur ?
 
-En mai, j'étais à Kolwezi pour une mission d'assistance IT au Katanga Business Meeting. Il fallait imprimer les badges des participants. J'ai pris l'initiative d'écrire un script relié à Brella, la plateforme de l'événement, pour automatiser l'impression. Résultat : une équipe soulagée. Aujourd'hui, je travaille pour le KBM.
-
-Personne ne m'avait demandé ce script. Il est né d'un problème concret, vu de près, et d'une solution livrée au bon moment.
-
-## Lundi, commencez sans client et sans abonnement
-
-Y a-t-il encore de l'espoir pour le développeur ? Oui, si on peut lui faire confiance. Et cette confiance se construit dès maintenant :
-
-- Trouvez un problème autour de vous.
-- Construisez pour vos amis, votre famille.
-- Contribuez à des communautés comme DevCom ou EspacesEsis.
-- Posez des questions et montrez votre travail.
-
-Soyez sérieux, construisez, et montrez que vous vous souciez de votre travail.
+Oui, si on peut lui faire confiance. Soyez sérieux, construisez, et montrez que vous vous souciez de votre travail.
