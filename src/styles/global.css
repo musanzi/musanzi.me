@@ -124,6 +124,9 @@
   .article-prose strong {
     @apply font-semibold text-neutral-100;
   }
+  .article-prose img {
+    @apply my-8 h-auto w-full rounded-xl border border-neutral-800;
+  }
 
   .article-prose blockquote {
     @apply border-l border-primary-600 pl-5 text-neutral-400 italic;
