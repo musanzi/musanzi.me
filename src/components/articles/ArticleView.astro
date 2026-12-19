@@ -75,18 +75,12 @@ const shareUrl = new URL(`/articles/${post.id}/`, Astro.site).href
         </div>
         <ShareButton class="shrink-0" dialogId="share-article" />
       </div>
-      <div class="mt-6 flex items-center justify-between gap-4 text-sm font-medium">
+      <div class="mt-6 text-sm font-medium">
         <a
           class="group inline-flex items-center gap-2 text-neutral-300 transition-colors hover:text-primary-300"
           href="/articles">
           <Icon class="size-4 transition-transform duration-200 group-hover:-translate-x-0.5" name="arrow-left" />
           Tous les articles
-        </a>
-        <a
-          class="group inline-flex items-center gap-2 text-primary-400 transition-colors hover:text-primary-300"
-          href="/#contact">
-          Me contacter
-          <Icon class="size-4 transition-transform duration-200 group-hover:translate-x-0.5" name="arrow-right" />
         </a>
       </div>
     </footer>
