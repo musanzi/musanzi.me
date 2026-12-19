@@ -60,14 +60,6 @@ Imaginez que vous êtes le patron. Dans votre entreprise, Claude ou Codex fait p
 - **L'ambition** : oser plus grand, surtout maintenant que les outils le permettent.
 - **La facilité de travail** : être quelqu'un avec qui on travaille facilement. C'est la qualité qu'on oublie le plus souvent.
 
-## La même situation, une autre issue
-
-Aujourd'hui, je travaille au KBM. Dans l'équipe, il y a une collègue très forte en IA. Elle génère des prototypes. Ça ne vous rappelle rien ?
-
-En 2025, quelqu'un génère une app sans moi, et j'ai peur de perdre ma place. En 2026, ma collègue génère des prototypes, et elle préfère me laisser développer et déployer. C'est l'entreprise qui paie mon abonnement Claude.
-
-Pourquoi ? Elle avait l'idée. Elle avait besoin de quelqu'un avec une expérience technique pour une solution fiable, et d'un regard curieux pour discuter des ajouts et des ajustements. L'IA est toujours là. Ce qui a changé, c'est la confiance.
-
 ## Y a-t-il encore de l'espoir pour le développeur ?
 
 Oui, si on peut lui faire confiance. Et cette confiance, personne ne naît avec. Je l'ai construite projet après projet.
