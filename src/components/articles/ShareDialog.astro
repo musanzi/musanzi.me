@@ -7,12 +7,14 @@ interface Props {
   id: string
   url: string
   title: string
+  description: string
   image?: ImageMetadata
 }
 
-const { id, url, title, image } = Astro.props
+const { id, url, title, description, image } = Astro.props
 const encodedUrl = encodeURIComponent(url)
 const encodedTitle = encodeURIComponent(title)
+const message = `${title}\n\n${description}\n\n${url}`
 
 const targets = [
   {
@@ -24,19 +26,19 @@ const targets = [
   {
     label: 'WhatsApp',
     icon: 'message',
-    href: `https://wa.me/?text=${encodeURIComponent(`${title} ${url}`)}`,
+    href: `https://wa.me/?text=${encodeURIComponent(message)}`,
     accent: 'group-hover:text-[#25d366] group-hover:bg-[#25d366]/15'
   },
   {
     label: 'X',
     icon: 'x-logo',
-    href: `https://x.com/intent/post?text=${encodedTitle}&url=${encodedUrl}`,
+    href: `https://x.com/intent/post?text=${encodeURIComponent(`${title} : ${description}`.slice(0, 250))}&url=${encodedUrl}`,
     accent: 'group-hover:text-neutral-50 group-hover:bg-neutral-50/10'
   },
   {
     label: 'E-mail',
     icon: 'mail',
-    href: `mailto:?subject=${encodedTitle}&body=${encodeURIComponent(`${title}\n\n${url}`)}`,
+    href: `mailto:?subject=${encodedTitle}&body=${encodeURIComponent(message)}`,
     accent: 'group-hover:text-primary-300 group-hover:bg-primary-500/15'
   }
 ] as const
@@ -48,7 +50,8 @@ const targets = [
   aria-labelledby={`${id}-title`}
   data-share-dialog
   data-share-url={url}
-  data-share-title={title}>
+  data-share-title={title}
+  data-share-text={description}>
   <div class="p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:p-6">
     <div class="mx-auto mb-4 h-1 w-10 rounded-full bg-neutral-700 sm:hidden" aria-hidden="true"></div>
     <div class="flex items-center justify-between gap-4">
@@ -62,7 +65,7 @@ const targets = [
       </button>
     </div>
 
-    <div class="mt-4 flex items-center gap-3 rounded-xl border border-neutral-800 bg-neutral-950/40 p-2.5">
+    <div class="mt-4 flex items-start gap-3 rounded-xl border border-neutral-800 bg-neutral-950/40 p-2.5">
       {
         image && (
           <Image
@@ -74,7 +77,10 @@ const targets = [
             alt="" />
         )
       }
-      <p class="line-clamp-2 text-sm leading-snug font-medium text-neutral-100">{title}</p>
+      <div class="min-w-0">
+        <p class="line-clamp-2 text-sm leading-snug font-medium text-neutral-100">{title}</p>
+        <p class="mt-1 line-clamp-2 text-xs leading-snug text-neutral-400">{description}</p>
+      </div>
     </div>
 
     <ul class="mt-5 grid grid-cols-4 gap-2" aria-label="Partager sur">
@@ -141,6 +147,7 @@ const targets = [
 
       const url = dialog.dataset.shareUrl ?? location.href
       const title = dialog.dataset.shareTitle ?? document.title
+      const text = dialog.dataset.shareText ?? ''
       const copyButton = dialog.querySelector<HTMLButtonElement>('[data-share-copy]')
       const copyLabel = dialog.querySelector<HTMLElement>('[data-share-copy-label]')
       const status = dialog.querySelector<HTMLElement>('[data-share-status]')
@@ -182,7 +189,7 @@ const targets = [
         nativeButton.classList.replace('hidden', 'flex')
         nativeButton.addEventListener('click', async () => {
           try {
-            await navigator.share({ title, url })
+            await navigator.share({ title, text, url })
             dialog.close()
           } catch {
             // The person closed the system share sheet.

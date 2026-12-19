@@ -91,6 +91,6 @@ const sourceUrl = `https://github.com/musanzi/musanzi.me/blob/main/src/content/a
         <Icon class="size-4 transition-transform duration-200 group-hover:translate-x-0.5" name="arrow-right" />
       </a>
     </footer>
-    <ShareDialog id="share-article" url={shareUrl} title={post.data.title} image={post.data.cover?.image} />
+    <ShareDialog id="share-article" url={shareUrl} title={post.data.title} description={post.data.description} image={post.data.cover?.image} />
   </article>
 </div>
