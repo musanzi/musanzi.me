@@ -4,13 +4,16 @@ import { z } from 'astro/zod'
 
 const articles = defineCollection({
   loader: glob({ base: './src/content/articles', pattern: '**/*.md' }),
-  schema: z.object({
+  schema: ({ image }) =>
+    z.object({
     title: z.string(),
     description: z.string(),
     publishedAt: z.coerce.date(),
     author: z.string().default('Wilfried Musanzi'),
     tags: z.array(z.string()).default([]),
-    cover: z.object({ title: z.string(), subtitle: z.string().optional() }).optional()
+    cover: z
+      .object({ title: z.string(), subtitle: z.string().optional(), image: image().optional() })
+      .optional()
   })
 })
 

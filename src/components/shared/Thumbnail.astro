@@ -1,16 +1,18 @@
 ---
+import type { ImageMetadata } from 'astro'
 import { Image } from 'astro:assets'
 import portrait from '../../assets/wilfried.jpeg'
 
 interface Props {
   title: string
   subtitle?: string
+  image?: ImageMetadata
   sizes?: string
   eager?: boolean
   class?: string
 }
 
-const { title, subtitle, sizes = '22rem', eager = false, class: className } = Astro.props
+const { title, subtitle, image, sizes = '22rem', eager = false, class: className } = Astro.props
 ---
 
 <div
@@ -19,6 +21,16 @@ const { title, subtitle, sizes = '22rem', eager = false, class: className } = As
     className
   ]}
   aria-hidden="true">
+  {image ? (
+    <Image
+      class="absolute inset-0 h-full w-full object-cover"
+      src={image}
+      widths={[320, 640, 960]}
+      sizes={sizes}
+      loading={eager ? 'eager' : 'lazy'}
+      alt="" />
+  ) : (
+  <>
   <div class="absolute inset-0 bg-[radial-gradient(60%_70%_at_30%_0%,rgb(255_255_255/0.12),transparent_72%)]"></div>
   <div class="absolute inset-y-0 right-0 w-[46%] overflow-hidden">
     <Image
@@ -34,4 +46,6 @@ const { title, subtitle, sizes = '22rem', eager = false, class: className } = As
     <p class="text-[6.4cqw] leading-[1.05] font-bold tracking-[-0.025em] text-balance text-neutral-50">{title}</p>
     {subtitle && <p class="mt-[2.4cqw] text-[2.9cqw] leading-snug text-pretty text-neutral-400">{subtitle}</p>}
   </div>
+  </>
+  )}
 </div>

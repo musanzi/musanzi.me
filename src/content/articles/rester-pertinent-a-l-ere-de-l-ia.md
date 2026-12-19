@@ -10,6 +10,7 @@ tags:
 cover:
   title: 'Rester pertinent à l’ère de l’IA'
   subtitle: 'Ma session au DevFest Lubumbashi 2026'
+  image: './images/devfest-2026-ia-ecrit-le-code.jpg'
 ---
 
 Au DevFest Lubumbashi 2026, je ne suis pas venu faire la démo d'un outil. Je suis venu parler d'une peur que j'ai eue, et de ce que j'en ai fait.
@@ -35,8 +36,6 @@ Sauf que si moi je peux, les autres aussi. Ce qui me ramenait à la question : s
 Revenons à cette app. L'idée était bonne, mais elle buggait, et il a fallu quelqu'un pour la mise en place, le nom de domaine, les tests, la stabilité, et pour s'assurer que tout marche. Essayer était la bonne décision.
 
 Aujourd'hui, cette app n'est ni en ligne, ni utilisée. Et soyons honnêtes : j'ai été appelé pour aider, moi aussi. Savoir déployer ne suffit donc pas non plus. Générer une app, c'est le début du travail, pas la fin.
-
-![Sur scène au DevFest Lubumbashi 2026, devant la diapositive « L'IA écrit le code. On paie quelqu'un en qui on a confiance. »](./images/devfest-2026-ia-ecrit-le-code.jpg)
 
 ## L'IA écrit le code. On paie quelqu'un en qui on a confiance.
 

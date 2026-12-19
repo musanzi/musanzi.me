@@ -19,6 +19,7 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
       class="transition-colors duration-200 group-hover:border-neutral-600"
       title={post.data.cover?.title ?? post.data.title}
       subtitle={post.data.cover?.subtitle}
+      image={post.data.cover?.image}
       sizes="(min-width: 40rem) 8rem, 46vw" />
     <div>
       <p class="flex flex-wrap items-center gap-x-2.5 font-code text-sm text-neutral-500">
