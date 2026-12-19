@@ -1,7 +1,7 @@
 ---
 title: "Rester pertinent en tant que développeur à l'ère de l'IA"
 description: "Ce que j'ai partagé au DevFest Lubumbashi 2026 : l'IA écrit le code, mais on paie quelqu'un en qui on a confiance. Cette confiance se construit à deux niveaux."
-publishedAt: 2026-12-19
+publishedAt: 2026-12-12
 author: 'Wilfried Musanzi'
 tags:
   - IA
