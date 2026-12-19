@@ -16,13 +16,13 @@ Au DevFest Lubumbashi 2026, je ne suis pas venu faire la démo d'un outil. Je su
 
 ## La peur
 
-Début 2025, mon chef a une idée d'application. Il ouvre Base44, décrit son idée et génère l'app, tout seul. Elle avait des bugs, mais elle était là, sur son écran.
+Début 2025, j'ai vu quelqu'un qui n'est pas développeur décrire une idée à un outil d'IA et générer une application, tout seul. Elle avait des bugs, mais elle était là, sur l'écran.
 
-Je me suis posé une question : s'il peut faire des apps seul, pourquoi me paierait-il ?
+Je me suis posé une question : si on peut faire des apps sans moi, pourquoi me paierait-on ?
 
 C'était un métier que j'aimais. C'était aussi un métier qui me nourrissait.
 
-Pour comprendre cette peur, il faut savoir d'où je viens. J'ai commencé à coder avant les agents : six ans de PHP, Laravel, Symfony, JavaScript, TypeScript, Node, AdonisJS et Angular. À l'époque, la valeur, c'était de savoir écrire du code. C'était difficile, donc précieux. C'est ce qui me mettait à part. Et soudain, un outil faisait ce qui me mettait à part. Je suis allé voir sur LinkedIn et sur X : ce n'était pas rassurant.
+Pour comprendre cette peur, il faut savoir d'où je viens. J'ai commencé à coder avant les agents : trois ans à apprendre et à multiplier les petits projets, puis trois ans à être payé pour ça. PHP, Laravel, Symfony, JavaScript, TypeScript, Node, AdonisJS, Angular. À l'époque, la valeur, c'était de savoir écrire du code. C'était difficile, donc précieux. C'est ce qui me mettait à part. Et soudain, un outil faisait ce qui me mettait à part. Je suis allé voir sur LinkedIn et sur X : ce n'était pas rassurant.
 
 ## J'ai choisi d'essayer l'outil
 
@@ -32,9 +32,9 @@ Sauf que si moi je peux, les autres aussi. Ce qui me ramenait à la question : s
 
 ## Générer une app, c'est le début du travail
 
-L'app de mon chef devait accompagner les entrepreneurs grâce à l'intelligence artificielle. Bonne idée. Mais elle buggait, et il est venu me voir. Il avait besoin de moi pour la mise en place, le nom de domaine, les tests, la stabilité, et pour s'assurer que tout marche. Je ne me moque pas de lui : il a eu raison d'essayer.
+Revenons à cette app. L'idée était bonne, mais elle buggait, et il a fallu quelqu'un pour la mise en place, le nom de domaine, les tests, la stabilité, et pour s'assurer que tout marche. Essayer était la bonne décision.
 
-Aujourd'hui, cette app n'est ni en ligne, ni utilisée. Et soyons honnêtes : j'étais là, moi aussi. Savoir déployer ne suffit donc pas non plus. Générer une app, c'est le début du travail, pas la fin.
+Aujourd'hui, cette app n'est ni en ligne, ni utilisée. Et soyons honnêtes : j'ai été appelé pour aider, moi aussi. Savoir déployer ne suffit donc pas non plus. Générer une app, c'est le début du travail, pas la fin.
 
 ![Sur scène au DevFest Lubumbashi 2026, devant la diapositive « L'IA écrit le code. On paie quelqu'un en qui on a confiance. »](./images/devfest-2026-ia-ecrit-le-code.jpg)
 
@@ -65,7 +65,7 @@ Imaginez que vous êtes le patron. Dans votre entreprise, Claude ou Codex fait p
 
 Aujourd'hui, je travaille au KBM. Dans l'équipe, il y a une collègue très forte en IA. Elle génère des prototypes. Ça ne vous rappelle rien ?
 
-En 2025, mon chef génère une app, et j'ai peur de perdre ma place. En 2026, ma collègue génère des prototypes, et elle préfère me laisser développer et déployer. C'est l'entreprise qui paie mon abonnement Claude.
+En 2025, quelqu'un génère une app sans moi, et j'ai peur de perdre ma place. En 2026, ma collègue génère des prototypes, et elle préfère me laisser développer et déployer. C'est l'entreprise qui paie mon abonnement Claude.
 
 Pourquoi ? Elle avait l'idée. Elle avait besoin de quelqu'un avec une expérience technique pour une solution fiable, et d'un regard curieux pour discuter des ajouts et des ajustements. L'IA est toujours là. Ce qui a changé, c'est la confiance.
 
