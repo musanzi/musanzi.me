@@ -14,7 +14,6 @@ interface Props {
 const { post } = Astro.props
 const { Content, headings } = await render(post)
 const shareUrl = new URL(`/articles/${post.id}/`, Astro.site).href
-const sourceUrl = `https://github.com/musanzi/musanzi.me/blob/main/src/content/articles/${post.id}.md`
 ---
 
 <div class="page-shell py-10 md:py-16 lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] lg:gap-16 xl:gap-24">
@@ -67,29 +66,29 @@ const sourceUrl = `https://github.com/musanzi/musanzi.me/blob/main/src/content/a
       <Content />
     </div>
 
-    <footer
-      class="mt-12 flex flex-col gap-4 border-t border-neutral-800 pt-8 text-sm font-medium sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
-      <a
-        class="group inline-flex items-center gap-2 text-neutral-300 transition-colors hover:text-primary-300"
-        href="/articles">
-        <Icon class="size-4 transition-transform duration-200 group-hover:-translate-x-0.5" name="arrow-left" />
-        Tous les articles
-      </a>
-      <a
-        class="inline-flex items-center gap-2 text-neutral-300 transition-colors hover:text-primary-300"
-        href={sourceUrl}
-        target="_blank"
-        rel="noreferrer">
-        <Icon class="size-4" name="github" />
-        Voir la source sur GitHub
-      </a>
-      <ShareButton class="sm:order-first" dialogId="share-article" />
-      <a
-        class="group inline-flex items-center gap-2 text-primary-400 transition-colors hover:text-primary-300"
-        href="/#contact">
-        Me contacter
-        <Icon class="size-4 transition-transform duration-200 group-hover:translate-x-0.5" name="arrow-right" />
-      </a>
+    <footer class="mt-12 border-t border-neutral-800 pt-8">
+      <div
+        class="flex flex-col items-start gap-4 rounded-2xl border border-neutral-800 bg-neutral-900/50 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+        <div>
+          <p class="font-semibold text-neutral-50">Cet article vous a été utile&nbsp;?</p>
+          <p class="mt-1 text-sm text-neutral-400">Partagez-le avec quelqu’un à qui il servira.</p>
+        </div>
+        <ShareButton class="shrink-0" dialogId="share-article" />
+      </div>
+      <div class="mt-6 flex items-center justify-between gap-4 text-sm font-medium">
+        <a
+          class="group inline-flex items-center gap-2 text-neutral-300 transition-colors hover:text-primary-300"
+          href="/articles">
+          <Icon class="size-4 transition-transform duration-200 group-hover:-translate-x-0.5" name="arrow-left" />
+          Tous les articles
+        </a>
+        <a
+          class="group inline-flex items-center gap-2 text-primary-400 transition-colors hover:text-primary-300"
+          href="/#contact">
+          Me contacter
+          <Icon class="size-4 transition-transform duration-200 group-hover:translate-x-0.5" name="arrow-right" />
+        </a>
+      </div>
     </footer>
     <ShareDialog id="share-article" url={shareUrl} title={post.data.title} description={post.data.description} image={post.data.cover?.image} />
   </article>
