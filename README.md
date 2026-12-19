@@ -1,6 +1,6 @@
 # musanzi.me
 
-The source code for [musanzi.me](https://musanzi.me), Wilfried Musanzi's personal site. The site is written in French. It introduces my work as a fullstack web developer and publishes articles, all open source.
+The source code for [musanzi.me](https://musanzi.me), Wilfried Musanzi's personal site. The site is written in French. It introduces my work building web applications and intelligent systems and publishes articles, all open source.
 
 ## Getting started
 
