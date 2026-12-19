@@ -1,6 +1,6 @@
 # musanzi.me
 
-The source code for [musanzi.me](https://musanzi.me), Wilfried Musanzi's personal site. The site is written in French. It introduces my work as a fullstack web developer and publishes articles, and later courses and talks, all open source.
+The source code for [musanzi.me](https://musanzi.me), Wilfried Musanzi's personal site. The site is written in French. It introduces my work as a fullstack web developer and publishes articles, all open source.
 
 ## Getting started
 
@@ -59,4 +59,4 @@ The deployed site URL is configured as `https://musanzi.me` in `astro.config.mjs
 
 ## License
 
-The site's code is licensed under the [MIT License](LICENSE). The written content (articles, courses, and talk material) is licensed under [CC BY 4.0](LICENSE-CONTENT.md).
+The site's code is licensed under the [MIT License](LICENSE). The written content (articles and talk material) is licensed under [CC BY 4.0](LICENSE-CONTENT.md).
