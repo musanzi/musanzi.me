@@ -1,0 +1,196 @@
+---
+import { Image } from 'astro:assets'
+import type { ImageMetadata } from 'astro'
+import Icon from '../shared/Icon.astro'
+
+interface Props {
+  id: string
+  url: string
+  title: string
+  image?: ImageMetadata
+}
+
+const { id, url, title, image } = Astro.props
+const encodedUrl = encodeURIComponent(url)
+const encodedTitle = encodeURIComponent(title)
+
+const targets = [
+  {
+    label: 'LinkedIn',
+    icon: 'linkedin',
+    href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`,
+    accent: 'group-hover:text-[#0a66c2] group-hover:bg-[#0a66c2]/15'
+  },
+  {
+    label: 'WhatsApp',
+    icon: 'message',
+    href: `https://wa.me/?text=${encodeURIComponent(`${title} ${url}`)}`,
+    accent: 'group-hover:text-[#25d366] group-hover:bg-[#25d366]/15'
+  },
+  {
+    label: 'X',
+    icon: 'x-logo',
+    href: `https://x.com/intent/post?text=${encodedTitle}&url=${encodedUrl}`,
+    accent: 'group-hover:text-neutral-50 group-hover:bg-neutral-50/10'
+  },
+  {
+    label: 'E-mail',
+    icon: 'mail',
+    href: `mailto:?subject=${encodedTitle}&body=${encodeURIComponent(`${title}\n\n${url}`)}`,
+    accent: 'group-hover:text-primary-300 group-hover:bg-primary-500/15'
+  }
+] as const
+---
+
+<dialog
+  id={id}
+  class="m-auto w-[min(28rem,calc(100vw-2rem))] translate-y-3 scale-[0.98] rounded-2xl border border-neutral-700/80 bg-neutral-900 p-0 text-neutral-200 opacity-0 shadow-2xl shadow-black/60 transition-[opacity,translate,scale,display,overlay] transition-discrete duration-200 ease-out backdrop:bg-black/0 backdrop:backdrop-blur-none backdrop:transition-[background-color,backdrop-filter,display,overlay] backdrop:transition-discrete backdrop:duration-200 open:translate-y-0 open:scale-100 open:opacity-100 open:backdrop:bg-black/60 open:backdrop:backdrop-blur-sm max-sm:mb-0 max-sm:w-full max-sm:max-w-none max-sm:rounded-b-none max-sm:border-x-0 max-sm:border-b-0 max-sm:translate-y-full max-sm:scale-100 max-sm:open:translate-y-0 starting:open:translate-y-3 starting:open:scale-[0.98] starting:open:opacity-0 starting:open:backdrop:bg-black/0 starting:open:backdrop:backdrop-blur-none max-sm:starting:open:translate-y-full"
+  aria-labelledby={`${id}-title`}
+  data-share-dialog
+  data-share-url={url}
+  data-share-title={title}>
+  <div class="p-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:p-6">
+    <div class="mx-auto mb-4 h-1 w-10 rounded-full bg-neutral-700 sm:hidden" aria-hidden="true"></div>
+    <div class="flex items-center justify-between gap-4">
+      <h2 id={`${id}-title`} class="text-lg font-semibold text-neutral-50">Partager l’article</h2>
+      <button
+        type="button"
+        class="grid size-9 place-items-center rounded-lg text-neutral-400 transition-colors hover:bg-neutral-800 hover:text-neutral-50"
+        aria-label="Fermer"
+        data-share-close>
+        <Icon class="size-5" name="close" />
+      </button>
+    </div>
+
+    <div class="mt-4 flex items-center gap-3 rounded-xl border border-neutral-800 bg-neutral-950/40 p-2.5">
+      {
+        image && (
+          <Image
+            class="aspect-video w-20 shrink-0 rounded-lg object-cover"
+            src={image}
+            widths={[160, 240]}
+            sizes="5rem"
+            loading="lazy"
+            alt="" />
+        )
+      }
+      <p class="line-clamp-2 text-sm leading-snug font-medium text-neutral-100">{title}</p>
+    </div>
+
+    <ul class="mt-5 grid grid-cols-4 gap-2" aria-label="Partager sur">
+      {
+        targets.map((target) => (
+          <li>
+            <a
+              class="group flex flex-col items-center gap-2 rounded-xl p-2 text-xs text-neutral-300 transition-colors hover:text-neutral-50 focus-visible:outline-2 focus-visible:outline-primary-500"
+              href={target.href}
+              target="_blank"
+              rel="noreferrer"
+              data-share-target>
+              <span
+                class:list={[
+                  'grid size-12 place-items-center rounded-full border border-neutral-700 bg-neutral-800/60 text-neutral-200 transition-[color,background-color,border-color,translate] duration-200 group-hover:-translate-y-0.5 group-hover:border-transparent',
+                  target.accent
+                ]}>
+                <Icon class="size-5" name={target.icon} />
+              </span>
+              {target.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="mt-5">
+      <p class="mb-2 text-xs font-medium text-neutral-400" id={`${id}-link-label`}>Ou copiez le lien</p>
+      <div class="flex items-center gap-2 rounded-xl border border-neutral-700 bg-neutral-950/50 p-1.5 pl-3 focus-within:border-primary-500">
+        <Icon class="size-4 shrink-0 text-neutral-500" name="link" />
+        <input
+          class="min-w-0 flex-1 bg-transparent font-code text-xs text-neutral-300 outline-none"
+          type="text"
+          value={url}
+          readonly
+          aria-labelledby={`${id}-link-label`}
+          data-share-input />
+        <button
+          type="button"
+          class="inline-flex min-h-9 shrink-0 items-center gap-1.5 rounded-lg bg-primary-action px-3 text-sm font-semibold text-white transition-colors hover:bg-primary-800 data-copied:bg-emerald-600"
+          data-share-copy>
+          <Icon class="hidden size-4 in-data-copied:block" name="check" />
+          <span data-share-copy-label>Copier</span>
+        </button>
+      </div>
+      <p class="sr-only" aria-live="polite" data-share-status></p>
+    </div>
+
+    <button
+      type="button"
+      class="mt-4 hidden min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-neutral-700 text-sm font-medium text-neutral-200 transition-colors hover:border-neutral-500 hover:bg-neutral-800/60"
+      data-share-native>
+      <Icon class="size-4" name="share" />
+      Autres applications
+    </button>
+  </div>
+</dialog>
+
+<script>
+  function setupShare() {
+    document.querySelectorAll<HTMLDialogElement>('[data-share-dialog]').forEach((dialog) => {
+      if (dialog.dataset.ready) return
+      dialog.dataset.ready = 'true'
+
+      const url = dialog.dataset.shareUrl ?? location.href
+      const title = dialog.dataset.shareTitle ?? document.title
+      const copyButton = dialog.querySelector<HTMLButtonElement>('[data-share-copy]')
+      const copyLabel = dialog.querySelector<HTMLElement>('[data-share-copy-label]')
+      const status = dialog.querySelector<HTMLElement>('[data-share-status]')
+      const input = dialog.querySelector<HTMLInputElement>('[data-share-input]')
+      const nativeButton = dialog.querySelector<HTMLButtonElement>('[data-share-native]')
+      let resetTimer: number | undefined
+
+      document.querySelectorAll<HTMLButtonElement>(`[data-share-open="${dialog.id}"]`).forEach((trigger) => {
+        trigger.addEventListener('click', () => dialog.showModal())
+      })
+
+      dialog.querySelector('[data-share-close]')?.addEventListener('click', () => dialog.close())
+      dialog.addEventListener('click', (event) => {
+        if (event.target === dialog) dialog.close()
+      })
+      dialog.querySelectorAll('[data-share-target]').forEach((link) => link.addEventListener('click', () => dialog.close()))
+
+      input?.addEventListener('focus', () => input.select())
+
+      copyButton?.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(url)
+        } catch {
+          input?.select()
+          document.execCommand('copy')
+        }
+        copyButton.toggleAttribute('data-copied', true)
+        if (copyLabel) copyLabel.textContent = 'Copié'
+        if (status) status.textContent = 'Lien copié dans le presse-papiers'
+        window.clearTimeout(resetTimer)
+        resetTimer = window.setTimeout(() => {
+          copyButton.removeAttribute('data-copied')
+          if (copyLabel) copyLabel.textContent = 'Copier'
+          if (status) status.textContent = ''
+        }, 2000)
+      })
+
+      if (nativeButton && typeof navigator.share === 'function') {
+        nativeButton.classList.replace('hidden', 'flex')
+        nativeButton.addEventListener('click', async () => {
+          try {
+            await navigator.share({ title, url })
+            dialog.close()
+          } catch {
+            // The person closed the system share sheet.
+          }
+        })
+      }
+    })
+  }
+
+  document.addEventListener('astro:page-load', setupShare)
+</script>

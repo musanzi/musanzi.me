@@ -3,6 +3,8 @@ import { render } from 'astro:content'
 import Icon from '../shared/Icon.astro'
 import Thumbnail from '../shared/Thumbnail.astro'
 import ArticleToc from './ArticleToc.astro'
+import ShareButton from './ShareButton.astro'
+import ShareDialog from './ShareDialog.astro'
 import { formatArticleDate, getReadingTime, type Article } from '../../lib/articles'
 
 interface Props {
@@ -11,6 +13,7 @@ interface Props {
 
 const { post } = Astro.props
 const { Content, headings } = await render(post)
+const shareUrl = new URL(`/articles/${post.id}/`, Astro.site).href
 const sourceUrl = `https://github.com/musanzi/musanzi.me/blob/main/src/content/articles/${post.id}.md`
 ---
 
@@ -35,7 +38,10 @@ const sourceUrl = `https://github.com/musanzi/musanzi.me/blob/main/src/content/a
         {post.data.title}
       </h1>
       <p class="mt-6 text-lg leading-relaxed text-neutral-400 md:text-xl">{post.data.description}</p>
-      <p class="mt-6 text-sm text-neutral-400">Par <span class="text-neutral-200">{post.data.author}</span></p>
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-4">
+        <p class="text-sm text-neutral-400">Par <span class="text-neutral-200">{post.data.author}</span></p>
+        <ShareButton dialogId="share-article" />
+      </div>
       {
         post.data.tags.length > 0 && (
           <ul class="mt-5 flex flex-wrap gap-2" aria-label="Thèmes">
@@ -77,6 +83,7 @@ const sourceUrl = `https://github.com/musanzi/musanzi.me/blob/main/src/content/a
         <Icon class="size-4" name="github" />
         Voir la source sur GitHub
       </a>
+      <ShareButton class="sm:order-first" dialogId="share-article" />
       <a
         class="group inline-flex items-center gap-2 text-primary-400 transition-colors hover:text-primary-300"
         href="/#contact">
@@ -84,5 +91,6 @@ const sourceUrl = `https://github.com/musanzi/musanzi.me/blob/main/src/content/a
         <Icon class="size-4 transition-transform duration-200 group-hover:translate-x-0.5" name="arrow-right" />
       </a>
     </footer>
+    <ShareDialog id="share-article" url={shareUrl} title={post.data.title} image={post.data.cover?.image} />
   </article>
 </div>

@@ -1,4 +1,5 @@
 ---
+import { getImage } from 'astro:assets'
 import { getCollection, type CollectionEntry } from 'astro:content'
 import ArticleView from '../../components/articles/ArticleView.astro'
 import Layout from '../../layouts/Layout.astro'
@@ -17,12 +18,22 @@ interface Props {
 }
 
 const { post } = Astro.props
+const cover = post.data.cover?.image
+const socialImage = cover
+  ? {
+      src: (await getImage({ src: cover, width: 1200, height: 630, fit: 'cover', format: 'jpeg', quality: 82 })).src,
+      width: 1200,
+      height: 630,
+      alt: post.data.title
+    }
+  : undefined
 ---
 
 <Layout
   title={`${post.data.title} | Wilfried Musanzi`}
   description={post.data.description}
   ogType="article"
-  publishedTime={post.data.publishedAt.toISOString()}>
+  publishedTime={post.data.publishedAt.toISOString()}
+  socialImage={socialImage}>
   <ArticleView post={post} />
 </Layout>
