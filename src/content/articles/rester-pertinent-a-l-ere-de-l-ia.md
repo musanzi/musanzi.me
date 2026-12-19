@@ -12,41 +12,65 @@ cover:
   subtitle: 'Ma session au DevFest Lubumbashi 2026'
 ---
 
-Au DevFest Lubumbashi 2026, j'ai partagé une question qui m'a longtemps empêché de dormir : « S'il peut faire des apps seul, pourquoi me paierait-il ? » Voici ce que j'ai dit sur scène, et ce que j'en retiens.
+Au DevFest Lubumbashi 2026, je ne suis pas venu faire la démo d'un outil. Je suis venu parler d'une peur que j'ai eue, et de ce que j'en ai fait.
 
-## Avant, savoir coder me mettait à part
+## La peur
 
-J'ai appris PHP avec Laravel et Symfony, puis JavaScript et TypeScript, Node.js, AdonisJS et Angular. Écrire du code était difficile, donc précieux. Ma valeur tenait en grande partie à ce que je savais faire et que d'autres ne savaient pas.
+Début 2025, mon chef a une idée d'application. Il ouvre Base44, décrit son idée et génère l'app, tout seul. Elle avait des bugs, mais elle était là, sur son écran.
 
-Puis l'IA est arrivée, et la question est devenue inévitable : si tout le monde peut générer une app, pourquoi vous payer, vous ?
+Je me suis posé une question : s'il peut faire des apps seul, pourquoi me paierait-il ?
 
-## Générer une app ne suffit pas à la faire vivre
+C'était un métier que j'aimais. C'était aussi un métier qui me nourrissait.
 
-En 2025, mon chef a généré une application avec l'IA. J'ai eu peur de perdre ma place. L'application tournait, avec des bugs. Mais il restait tout le reste : la mise en place, le nom de domaine, les tests, la stabilité. Aujourd'hui, elle n'est ni en ligne, ni utilisée.
+Pour comprendre cette peur, il faut savoir d'où je viens. J'ai commencé à coder avant les agents : six ans de PHP, Laravel, Symfony, JavaScript, TypeScript, Node, AdonisJS et Angular. À l'époque, la valeur, c'était de savoir écrire du code. C'était difficile, donc précieux. C'est ce qui me mettait à part. Et soudain, un outil faisait ce qui me mettait à part. Je suis allé voir sur LinkedIn et sur X : ce n'était pas rassurant.
 
-En 2026, la même situation a pris une tout autre tournure. Une collègue génère des prototypes, puis elle me confie le développement. Et c'est l'entreprise qui paie mon abonnement Claude.
+## J'ai choisi d'essayer l'outil
 
-Entre les deux, une seule chose a changé : la confiance.
+Je pouvais rester dans la peur, ou essayer l'outil. Depuis le début de cette année, j'ai pleinement embrassé l'IA. Je produis plus qu'avant, mais surtout, je suis plus ambitieux. Il y a des projets que je n'osais pas toucher à cause de ma limite technique. Aujourd'hui, j'essaie.
+
+Sauf que si moi je peux, les autres aussi. Ce qui me ramenait à la question : si tout le monde peut générer une app, pourquoi vous payer, vous ?
+
+## Générer une app, c'est le début du travail
+
+L'app de mon chef devait accompagner les entrepreneurs grâce à l'intelligence artificielle. Bonne idée. Mais elle buggait, et il est venu me voir. Il avait besoin de moi pour la mise en place, le nom de domaine, les tests, la stabilité, et pour s'assurer que tout marche. Je ne me moque pas de lui : il a eu raison d'essayer.
+
+Aujourd'hui, cette app n'est ni en ligne, ni utilisée. Et soyons honnêtes : j'étais là, moi aussi. Savoir déployer ne suffit donc pas non plus. Générer une app, c'est le début du travail, pas la fin.
 
 ![Sur scène au DevFest Lubumbashi 2026, devant la diapositive « L'IA écrit le code. On paie quelqu'un en qui on a confiance. »](./images/devfest-2026-ia-ecrit-le-code.jpg)
 
 ## L'IA écrit le code. On paie quelqu'un en qui on a confiance.
 
-Je l'ai vu dans mes propres tarifs. Au début, je demandais 500 $ et j'avais peur de les encaisser avant la fin du projet. Aujourd'hui, je demande 1 000 $, payés avant de commencer, et je dors sans cauchemars. Plus je livrais, plus j'osais demander.
+C'est ma réponse, et la phrase à retenir. Cette confiance, je l'ai apprise avec l'argent.
+
+Au début de ma carrière, j'avais peur de prendre 500 dollars avant d'avoir fini un projet et de l'avoir validé avec le client. Je me disais : et si ça ne marche pas ? Puis j'ai construit. Un projet, puis un autre. Les clients étaient satisfaits. Et un jour, j'ai pris 1 000 dollars avant même de commencer, et j'ai dormi sans cauchemars.
+
+Qu'est-ce qui avait changé ? Je savais que j'étais capable de livrer. L'expertise technique donne la confiance en soi pour vendre. Et quand vous avez confiance, le client le sent.
 
 ![Pendant la session : « Plus je livrais, plus j'osais demander », de 500 $ à 1 000 $.](./images/devfest-2026-confiance-prix.jpg)
 
 ## La confiance se construit à deux niveaux
 
-**Le niveau technique : je sais construire.** Je comprends ce que l'IA produit. J'ai confiance dans le résultat, et j'inspire confiance. Tout le monde a Claude ou Codex : entre celui qui sait coder et celui qui ne sait pas, qui embaucheriez-vous ?
+**Le niveau technique : je sais construire, et je comprends ce que l'IA produit.** Certains disent qu'il n'est plus nécessaire d'apprendre à coder. Je pense le contraire : on ne peut pas vérifier ce qu'on ne comprend pas. « Au-delà du code » ne veut pas dire « sans le code ».
 
-**Le niveau tactique : je sais à quoi ça sert.** Je sais ce que le projet rapporte à l'entreprise et ce qu'il simplifie pour l'équipe. Quatre qualités font ce niveau :
+Imaginez que vous êtes le patron. Dans votre entreprise, Claude ou Codex fait partie du quotidien. Deux candidats : l'un sait coder, l'autre non. Moi, je prends celui qui sait coder. Même s'il n'écrit plus tout le code lui-même, il sait quand l'IA se trompe.
 
-- **Ambition** : oser des projets plus grands. Hier, ma limite technique me faisait peur ; aujourd'hui, j'ose des projets très ambitieux.
-- **Responsabilité** : répondre de ce qu'on livre.
-- **Curiosité** : poser des questions, proposer mieux.
-- **Relations** : être facile à vivre en équipe.
+**Le niveau tactique : je sais à quoi ça sert.** Qu'est-ce que ça rapporte à l'entreprise ? Qu'est-ce que ça simplifie pour l'équipe ? Pour une entreprise, c'est ce niveau qui compte. Mais sans le niveau technique, on ne tient pas ses promesses. Il repose sur quatre qualités :
+
+- **La curiosité** : poser des questions, proposer des ajouts et des ajustements.
+- **La responsabilité** : c'est moi qui ai livré, donc c'est moi qui réponds. L'IA ne répondra pas au téléphone quand le client appelle.
+- **L'ambition** : oser plus grand, surtout maintenant que les outils le permettent.
+- **La facilité de travail** : être quelqu'un avec qui on travaille facilement. C'est la qualité qu'on oublie le plus souvent.
+
+## La même situation, une autre issue
+
+Aujourd'hui, je travaille au KBM. Dans l'équipe, il y a une collègue très forte en IA. Elle génère des prototypes. Ça ne vous rappelle rien ?
+
+En 2025, mon chef génère une app, et j'ai peur de perdre ma place. En 2026, ma collègue génère des prototypes, et elle préfère me laisser développer et déployer. C'est l'entreprise qui paie mon abonnement Claude.
+
+Pourquoi ? Elle avait l'idée. Elle avait besoin de quelqu'un avec une expérience technique pour une solution fiable, et d'un regard curieux pour discuter des ajouts et des ajustements. L'IA est toujours là. Ce qui a changé, c'est la confiance.
 
 ## Y a-t-il encore de l'espoir pour le développeur ?
 
-Oui, si on peut lui faire confiance. Soyez sérieux, construisez, et montrez que vous vous souciez de votre travail.
+Oui, si on peut lui faire confiance. Et cette confiance, personne ne naît avec. Je l'ai construite projet après projet.
+
+Si vous ne gardez qu'une chose : soyez sérieux, construisez, et montrez que vous vous souciez de votre travail. L'IA écrit le code. On paie quelqu'un en qui on a confiance. Devenez cette personne.
