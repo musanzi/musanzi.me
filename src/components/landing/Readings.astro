@@ -1,0 +1,39 @@
+---
+import { Image } from 'astro:assets'
+import aiEngineering from '../../assets/books/ai-engineering.webp'
+import dataIntensive from '../../assets/books/designing-data-intensive-applications.jpg'
+
+const books = [
+  { title: 'Designing Data-Intensive Applications', author: 'Martin Kleppmann', cover: dataIntensive },
+  { title: 'AI Engineering', author: 'Chip Huyen', cover: aiEngineering }
+]
+---
+
+<section id="lectures" class="scroll-mt-32 md:scroll-mt-20" aria-labelledby="readings-title">
+  <div class="page-shell pb-14 md:pb-20">
+    <h2
+      id="readings-title"
+      class="text-3xl leading-[1.1] font-bold tracking-[-0.03em] text-neutral-50 md:text-4xl">
+      Mes lectures en cours
+    </h2>
+    <ul class="mt-8 grid gap-6 sm:grid-cols-2 md:mt-10 md:gap-8">
+      {books.map((book) => (
+        <li class="flex items-center gap-5">
+          <div class="flex h-36 w-28 shrink-0 items-center justify-center md:h-44 md:w-36">
+            <Image
+              class="max-h-full w-auto max-w-full rounded-md border border-neutral-800"
+              src={book.cover}
+              width={296}
+              alt="" />
+          </div>
+          <div>
+            <h3 lang="en" class="text-lg leading-snug font-semibold text-balance text-neutral-50 md:text-xl">
+              {book.title}
+            </h3>
+            <p class="mt-1.5 text-neutral-400">{book.author}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
