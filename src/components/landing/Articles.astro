@@ -4,7 +4,7 @@ import ArticleRow from '../articles/ArticleRow.astro'
 import Icon from '../shared/Icon.astro'
 import { sortArticles } from '../../lib/articles'
 
-const articles = sortArticles(await getCollection('articles')).slice(0, 3)
+const articles = sortArticles(await getCollection('articles'))
 ---
 
 <section id="articles" class="scroll-mt-32 md:scroll-mt-20" aria-labelledby="articles-title">
