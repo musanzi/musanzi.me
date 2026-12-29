@@ -10,7 +10,8 @@ tags:
 cover:
   title: 'Rester pertinent à l’ère de l’IA'
   subtitle: 'Ma session au DevFest Lubumbashi 2026'
-  image: './images/devfest-2026-ia-ecrit-le-code.jpg'
+  photo: './images/devfest-2026-ia-ecrit-le-code.jpg'
+  photoPosition: '34% 50%'
 ---
 
 Quand tout le monde a le même outil que toi, vous avez les mêmes possibilités. Alors qu'est-ce qui vous différencie ? C'est la question que j'ai posée au DevFest Lubumbashi 2026, et je me l'étais d'abord posée à moi-même.
