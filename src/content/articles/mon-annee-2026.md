@@ -24,7 +24,7 @@ Aujourd'hui, je fais des apps conteneurisées. Les notions que j'ai apprises me 
 
 ## J'ai partagé ce que je sais
 
-J'ai failli oublier : cette année, j'ai aussi donné des formations, quand j'étais au [CINOLU](https://cinolu.org).
+Cette année, j'ai aussi donné des formations, quand j'étais au [CINOLU](https://cinolu.org).
 
 Il y a eu les bases de l'informatique pour les enfants de 3 à 10 ans. Avec Scratch, on a fait de petites animations, et j'étais surpris de voir des jeunes aussi intelligents que ça, mdr... Il y a eu aussi les bases du développement web pour les grands, de 12 à 24 ans, et enfin l'intelligence artificielle, dans le programme Mayele Sprint.
 
