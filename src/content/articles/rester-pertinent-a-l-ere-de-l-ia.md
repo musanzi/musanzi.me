@@ -27,7 +27,7 @@ Alors j'ai commencé à avoir peur. Ça veut donc dire qu'il n'y a plus d'espoir
 
 Avant, savoir coder, connaître des technologies comme Python, TypeScript, Node.js, Angular ou NestJS, c'était ça ma vraie valeur. C'était difficile, donc précieux, et on me payait pour ça. Plus vous en connaissiez, plus vous aviez de chances de gagner un peu plus, parfois. Il y avait même des groupes dédiés juste aux technologies, et on aimait ça.
 
-Classiquement, quelqu'un avait une idée ou un problème et le décrivait. On appelait ça un cahier des charges, et nous, on le traduisait en code. On ne va pas se mentir : ça, ça n'existe plus.
+Classiquement, quelqu'un avait une idée ou un problème et le décrivait. On appelait ça un cahier des charges, et nous, on le traduisait en code.
 
 ## Ce qui nous reste
 
@@ -50,3 +50,7 @@ Au-delà d'écrire du code, il y a des acquis, comme le jargon. C'est en faisant
 C'est aussi en faisant seul qu'on comprend comment se construit une application, quels sont les blocs et comment ils interagissent. Sur la durée, ça fait un bon développeur. Et ça construit la confiance : la confiance en soi, et celle de ceux à qui on espère vendre.
 
 ![Pendant la session : « Plus je livrais, plus j'osais demander », de 500 $ à 1 000 $.](./images/devfest-2026-confiance-prix.jpg)
+
+> « La poursuite de l'excellence n'a pas besoin de justification. »
+>
+> Mitchell Hashimoto, sur X
