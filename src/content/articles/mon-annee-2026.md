@@ -35,3 +35,16 @@ En décembre, j'ai continué à partager, cette fois au DevFest Lubumbashi 2026,
 J'ai aussi rencontré des gens qui m'ont inspiré et qui m'ont ouvert les portes à de nouvelles opportunités, notamment l'équipe [KBM](https://www.kbm-rdc.com). En mai, à Kolwezi, j'ai fait du support IT pendant la septième édition.
 
 C'était une belle expérience. J'ai appris, j'ai grandi, j'ai partagé.
+
+## L'année en images
+
+<div class="gallery">
+
+![Affiche du KBM à Kolwezi, à l'Assemblée provinciale du Lualaba, les 21 et 22 mai 2026.](./images/mon-annee-2026/kbm-kolwezi-affiche.jpg)
+![Mon badge d'organisateur au KBM Kolwezi 2026.](./images/mon-annee-2026/badge-kbm.jpg)
+![Le tee-shirt, la casquette et le badge du KBM posés à côté de mon ordinateur.](./images/mon-annee-2026/tenue-kbm.jpg)
+![Au micro pendant ma session au DevFest Lubumbashi 2026.](./images/mon-annee-2026/devfest-lubumbashi.jpg)
+![Pendant une présentation, debout devant un écran.](./images/mon-annee-2026/presentation.jpg)
+![Souriant devant mon ordinateur, un casque sur les oreilles.](./images/mon-annee-2026/au-travail.jpg)
+
+</div>
