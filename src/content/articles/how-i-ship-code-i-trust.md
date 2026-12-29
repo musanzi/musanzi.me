@@ -1,6 +1,6 @@
 ---
 title: 'How I ship code I trust'
-description: "Je ne relis plus tout le code que l'IA écrit. Voici comment je travaille pour pouvoir quand même lui faire confiance."
+description: "Comment je fais pour livrer du code en lequel j'ai confiance ? Voici mes techniques de développement agentique."
 publishedAt: 2026-12-29
 author: 'Wilfried Musanzi'
 tags:
