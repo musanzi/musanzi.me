@@ -1,6 +1,6 @@
 ---
 title: "Rester pertinent en tant que développeur à l'ère de l'IA"
-description: "Ce que j'ai partagé au DevFest Lubumbashi 2026 : l'IA écrit le code, mais on paie quelqu'un en qui on a confiance."
+description: "Quand tout le monde a le même outil que toi, vous avez les mêmes possibilités. Alors qu'est-ce qui vous différencie ?"
 publishedAt: 2026-12-12
 author: 'Wilfried Musanzi'
 tags:
@@ -13,55 +13,40 @@ cover:
   image: './images/devfest-2026-ia-ecrit-le-code.jpg'
 ---
 
-Au DevFest Lubumbashi 2026, je ne suis pas venu faire la démo d'un outil. Je suis venu parler d'une peur que j'ai eue, et de ce que j'en ai fait.
+Quand tout le monde a le même outil que toi, vous avez les mêmes possibilités. Alors qu'est-ce qui vous différencie ? C'est la question que j'ai posée au DevFest Lubumbashi 2026, et je me l'étais d'abord posée à moi-même.
 
 ## La peur
 
-Début 2025, j'ai vu quelqu'un qui n'est pas développeur décrire une idée à un outil d'IA et générer une application, tout seul. Elle avait des bugs, mais elle était là, sur l'écran.
+En 2025, j'ai vu quelqu'un générer une application sans moi et sans mon aide. Juste une idée, 100 et quelques dollars sur son compte, un abonnement à Base44 ou Lovable, et il aura quelque chose de fonctionnel qui résout son problème. Pourquoi me paierait-il dans ce cas ?
 
-Je me suis posé une question : si on peut faire des apps sans moi, pourquoi me paierait-on ?
+Avant, je me faisais un peu d'argent avec des sites vitrines et des portfolios. En tout cas plus maintenant, mdr...
 
-C'était un métier que j'aimais. C'était aussi un métier qui me nourrissait.
+Alors j'ai commencé à avoir peur. Ça veut donc dire qu'il n'y a plus d'espoir pour ce métier que j'aimais et qui commençait à peine à me nourrir ?
 
-Pour comprendre cette peur, il faut savoir d'où je viens. J'ai commencé à coder avant les agents : trois ans à apprendre et à multiplier les petits projets, puis trois ans à être payé pour ça. PHP, Laravel, Symfony, JavaScript, TypeScript, Node, AdonisJS, Angular. À l'époque, la valeur, c'était de savoir écrire du code. C'était difficile, donc précieux. C'est ce qui me mettait à part. Et soudain, un outil faisait ce qui me mettait à part. Je suis allé voir sur LinkedIn et sur X : ce n'était pas rassurant.
+## Ce qui faisait ma valeur
 
-## J'ai choisi d'essayer l'outil
+Avant, savoir coder, connaître des technologies comme Python, TypeScript, Node.js, Angular ou NestJS, c'était ça ma vraie valeur. C'était difficile, donc précieux, et on me payait pour ça. Plus vous en connaissiez, plus vous aviez de chances de gagner un peu plus, parfois. Il y avait même des groupes dédiés juste aux technologies, et on aimait ça.
 
-Je pouvais rester dans la peur, ou essayer l'outil. Depuis le début de cette année, j'ai pleinement embrassé l'IA. Je produis plus qu'avant, mais surtout, je suis plus ambitieux. Il y a des projets que je n'osais pas toucher à cause de ma limite technique. Aujourd'hui, j'essaie.
+Classiquement, quelqu'un avait une idée ou un problème et le décrivait. On appelait ça un cahier des charges, et nous, on le traduisait en code. On ne va pas se mentir : ça, ça n'existe plus.
 
-Sauf que si moi je peux, les autres aussi. Ce qui me ramenait à la question : si tout le monde peut générer une app, pourquoi vous payer, vous ?
+## Ce qui nous reste
 
-## Générer une app, c'est le début du travail
+Que nous reste-t-il donc, si tout le monde peut faire une application avec une IA ? Pour moi, quatre choses.
 
-Revenons à cette app. L'idée était bonne, mais elle buggait, et il a fallu quelqu'un pour la mise en place, le nom de domaine, les tests, la stabilité, et pour s'assurer que tout marche. Essayer était la bonne décision.
+**Le contexte.** Moi, je connais mon pays. Je connais les défis de l'adoption du numérique, et la connexion, souvent à plaindre en RDC. Je parle aux utilisateurs, j'entends leurs frustrations, je vois l'expression faciale de mon chef lors de la démo. Tout ça construit un énorme contexte qui m'aide à orienter le produit que je construis.
 
-Aujourd'hui, cette app n'est ni en ligne, ni utilisée. Et soyons honnêtes : j'ai été appelé pour aider, moi aussi. Savoir déployer ne suffit donc pas non plus. Générer une app, c'est le début du travail, pas la fin.
+**L'ambition.** Hier, la limite technique était un véritable frein. Aujourd'hui, l'IA couvre ce trou-là, et il devient possible de faire des choses qui étaient techniquement difficiles. Nous pouvons donc être plus ambitieux, oser, et itérer.
 
-## L'IA écrit le code. On paie quelqu'un en qui on a confiance.
+**La responsabilité.** Si au final je vais mettre mon nom dessus, alors j'ai intérêt à être sérieux et à montrer à mes supérieurs et à mes partenaires que *je peux résoudre leur problème*.
 
-C'est ma réponse, et la phrase à retenir. Cette confiance, je l'ai apprise avec l'argent.
+**L'authenticité.** J'essaie de ne pas perdre la touche unique et personnelle, que ce soit en termes de goût ou de fonctionnalités.
 
-Au début de ma carrière, j'avais peur de prendre 500 dollars avant d'avoir fini un projet et de l'avoir validé avec le client. Je me disais : et si ça ne marche pas ? Puis j'ai construit. Un projet, puis un autre. Les clients étaient satisfaits. Et un jour, j'ai pris 1 000 dollars avant même de commencer, et j'ai dormi sans cauchemars.
+## Quand on apprend, il faut faire seul
 
-Qu'est-ce qui avait changé ? Je savais que j'étais capable de livrer. L'expertise technique donne la confiance en soi pour vendre. Et quand vous avez confiance, le client le sent.
+Tout ça ne veut pas dire qu'il ne faut plus apprendre à coder. Mon conseil, c'est que lorsqu'on apprend, il faut faire seul.
+
+Au-delà d'écrire du code, il y a des acquis, comme le jargon. C'est en faisant seul que vous découvrez ce qu'est une librairie, à quoi ça sert, où on la trouve, comment on l'installe. Vous découvrez ce qu'est une API REST, Redis, un worker... La plupart de ces notions, on ne les découvre pas le premier mois. Étant développeur web, je sais que ces termes peuvent être intimidants au premier abord, mais ils deviennent familiers avec le temps et les besoins.
+
+C'est aussi en faisant seul qu'on comprend comment se construit une application, quels sont les blocs et comment ils interagissent. Sur la durée, ça fait un bon développeur. Et ça construit la confiance : la confiance en soi, et celle de ceux à qui on espère vendre.
 
 ![Pendant la session : « Plus je livrais, plus j'osais demander », de 500 $ à 1 000 $.](./images/devfest-2026-confiance-prix.jpg)
-
-## La confiance se construit à deux niveaux
-
-**Le niveau technique : je sais construire, et je comprends ce que l'IA produit.** Certains disent qu'il n'est plus nécessaire d'apprendre à coder. Je pense le contraire : on ne peut pas vérifier ce qu'on ne comprend pas. « Au-delà du code » ne veut pas dire « sans le code ».
-
-Imaginez que vous êtes le patron. Dans votre entreprise, Claude ou Codex fait partie du quotidien. Deux candidats : l'un sait coder, l'autre non. Moi, je prends celui qui sait coder. Même s'il n'écrit plus tout le code lui-même, il sait quand l'IA se trompe.
-
-**Le niveau tactique : je sais à quoi ça sert.** Qu'est-ce que ça rapporte à l'entreprise ? Qu'est-ce que ça simplifie pour l'équipe ? Pour une entreprise, c'est ce niveau qui compte. Mais sans le niveau technique, on ne tient pas ses promesses. Il repose sur quatre qualités :
-
-- **La curiosité** : poser des questions, proposer des ajouts et des ajustements.
-- **La responsabilité** : c'est moi qui ai livré, donc c'est moi qui réponds. L'IA ne répondra pas au téléphone quand le client appelle.
-- **L'ambition** : oser plus grand, surtout maintenant que les outils le permettent.
-- **La facilité de travail** : être quelqu'un avec qui on travaille facilement. C'est la qualité qu'on oublie le plus souvent.
-
-## Y a-t-il encore de l'espoir pour le développeur ?
-
-Oui, si on peut lui faire confiance. Et cette confiance, personne ne naît avec. Je l'ai construite projet après projet.
-
-Si vous ne gardez qu'une chose : soyez sérieux, construisez, et montrez que vous vous souciez de votre travail. L'IA écrit le code. On paie quelqu'un en qui on a confiance. Devenez cette personne.
