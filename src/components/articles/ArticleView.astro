@@ -57,6 +57,8 @@ const shareUrl = new URL(`/articles/${post.id}/`, Astro.site).href
       title={post.data.cover?.title ?? post.data.title}
       subtitle={post.data.cover?.subtitle}
       image={post.data.cover?.image}
+      photo={post.data.cover?.photo}
+      photoPosition={post.data.cover?.photoPosition}
       sizes="(min-width: 48rem) 22rem, 46vw"
       eager />
 
@@ -84,6 +86,6 @@ const shareUrl = new URL(`/articles/${post.id}/`, Astro.site).href
         </a>
       </div>
     </footer>
-    <ShareDialog id="share-article" url={shareUrl} title={post.data.title} description={post.data.description} image={post.data.cover?.image} />
+    <ShareDialog id="share-article" url={shareUrl} title={post.data.title} description={post.data.description} image={post.data.cover?.image ?? post.data.cover?.photo} />
   </article>
 </div>

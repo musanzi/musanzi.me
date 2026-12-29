@@ -10,6 +10,9 @@ tags:
 cover:
   title: 'How I ship code I trust'
   subtitle: 'De l’idée à la pull request, avec des agents'
+  photo: './images/mon-annee-2026/presentation.jpg'
+  photoPosition: '50% 25%'
+  socialCrop: 'top'
 ---
 
 Je ne relis plus tout le code que l'IA écrit, je relis de temps en temps. Alors comment je fais pour livrer du code en lequel j'ai confiance ? Voici mes techniques de développement agentique, où j'utilise principalement [les skills de Matt Pocock](https://github.com/mattpocock/skills).

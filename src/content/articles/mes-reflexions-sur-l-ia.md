@@ -10,6 +10,9 @@ tags:
 cover:
   title: "Mes réflexions sur l'IA"
   subtitle: 'Ce que je lui confie, et ce que je garde pour moi'
+  photo: './images/mon-annee-2026/au-travail.jpg'
+  photoPosition: '50% 60%'
+  socialCrop: 'attention'
 ---
 
 Avant, quand j'écrivais mon code manuellement, parfois je passais à côté d'un `await` et j'étais surpris que les données n'arrivent pas au front. Après une heure ou deux, je finissais par réaliser que oh tiens, c'était donc ça...

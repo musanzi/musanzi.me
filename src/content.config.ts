@@ -12,7 +12,7 @@ const articles = defineCollection({
     author: z.string().default('Wilfried Musanzi'),
     tags: z.array(z.string()).default([]),
     cover: z
-      .object({ title: z.string(), subtitle: z.string().optional(), image: image().optional() })
+      .object({ title: z.string(), subtitle: z.string().optional(), image: image().optional(), photo: image().optional(), photoPosition: z.string().default('50% 20%'), socialCrop: z.enum(['center', 'top', 'attention']).default('center') })
       .optional()
   })
 })

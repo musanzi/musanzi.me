@@ -10,6 +10,9 @@ tags:
 cover:
   title: 'Mon année 2026'
   subtitle: 'J’ai appris, j’ai grandi, j’ai partagé'
+  photo: './images/mon-annee-2026/devfest-lubumbashi.jpg'
+  photoPosition: '50% 25%'
+  socialCrop: 'top'
 ---
 
 2026 a été une année remplie, du point de vue technique comme du point de vue humain.

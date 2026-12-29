@@ -20,6 +20,8 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
       title={post.data.cover?.title ?? post.data.title}
       subtitle={post.data.cover?.subtitle}
       image={post.data.cover?.image}
+      photo={post.data.cover?.photo}
+      photoPosition={post.data.cover?.photoPosition}
       sizes="(min-width: 40rem) 8rem, 46vw" />
     <div>
       <p class="flex flex-wrap items-center gap-x-2.5 font-code text-sm text-neutral-500">
