@@ -50,7 +50,7 @@ const structuredData = {
 ---
 
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -60,6 +60,23 @@ const structuredData = {
     <meta name="author" content="Wilfried Musanzi" />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#181715" />
+    <script is:inline>
+      window.applyTheme = (page, theme) => {
+        page.documentElement.dataset.theme = theme;
+        page.querySelector('meta[name="theme-color"]').content = theme === 'light' ? '#faf8f5' : '#181715';
+      };
+      (() => {
+        const savedTheme = () => {
+          try {
+            return localStorage.getItem('theme') === 'light' ? 'light' : 'dark';
+          } catch {
+            return document.documentElement.dataset.theme;
+          }
+        };
+        window.applyTheme(document, savedTheme());
+        document.addEventListener('astro:before-swap', (event) => window.applyTheme(event.newDocument, savedTheme()));
+      })();
+    </script>
     <link rel="canonical" href={canonicalURL} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta property="og:type" content={ogType} />

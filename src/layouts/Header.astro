@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets'
 import portrait from '../assets/wilfried.jpeg'
 import Icon from '../components/shared/Icon.astro'
+import ThemeToggle from '../components/shared/ThemeToggle.astro'
 ---
 
 <header class="sticky top-0 z-40 border-b border-neutral-700/70 bg-surface">
@@ -17,7 +18,8 @@ import Icon from '../components/shared/Icon.astro'
         alt="" />
     </a>
 
-    <div class="ml-auto flex items-center gap-2">
+    <div class="ml-auto flex items-center gap-1 sm:gap-2">
+      <ThemeToggle />
       <a
         class="grid size-10 place-items-center rounded-md text-neutral-400 transition-colors hover:bg-neutral-800/70 hover:text-neutral-50"
         href="https://github.com/musanzi"
