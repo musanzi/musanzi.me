@@ -8,10 +8,8 @@ tags:
   - Génie logiciel
   - Développement agentique
 cover:
-  title: 'How I ship code I trust'
-  subtitle: 'De l’idée à la pull request, avec des agents'
+  motif: 'pipeline'
   photo: './images/mon-annee-2026/presentation.jpg'
-  photoPosition: '50% 25%'
   socialCrop: 'top'
 ---
 

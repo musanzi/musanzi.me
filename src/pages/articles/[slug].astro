@@ -18,7 +18,7 @@ interface Props {
 }
 
 const { post } = Astro.props
-const cover = post.data.cover?.image ?? post.data.cover?.photo
+const cover = post.data.cover?.photo
 const socialImage = cover
   ? {
       src: (await getImage({ src: cover, width: 1200, height: 630, fit: 'cover', position: post.data.cover?.socialCrop, format: 'jpeg', quality: 82 })).src,

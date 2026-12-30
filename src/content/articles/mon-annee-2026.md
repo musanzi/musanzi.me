@@ -8,10 +8,8 @@ tags:
   - DevOps
   - Communauté
 cover:
-  title: 'Mon année 2026'
-  subtitle: 'J’ai appris, j’ai grandi, j’ai partagé'
+  motif: 'year'
   photo: './images/mon-annee-2026/devfest-lubumbashi.jpg'
-  photoPosition: '50% 25%'
   socialCrop: 'top'
 ---
 

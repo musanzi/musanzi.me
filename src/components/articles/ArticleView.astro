@@ -1,7 +1,7 @@
 ---
 import { render } from 'astro:content'
 import Icon from '../shared/Icon.astro'
-import Thumbnail from '../shared/Thumbnail.astro'
+import ArticleMotif from './ArticleMotif.astro'
 import ArticleToc from './ArticleToc.astro'
 import ShareButton from './ShareButton.astro'
 import ShareDialog from './ShareDialog.astro'
@@ -52,15 +52,9 @@ const shareUrl = new URL(`/articles/${post.id}/`, Astro.site).href
       }
     </header>
 
-    <Thumbnail
+    <ArticleMotif
       class="mt-8 md:mt-10"
-      title={post.data.cover?.title ?? post.data.title}
-      subtitle={post.data.cover?.subtitle}
-      image={post.data.cover?.image}
-      photo={post.data.cover?.photo}
-      photoPosition={post.data.cover?.photoPosition}
-      sizes="(min-width: 48rem) 22rem, 46vw"
-      eager />
+      name={post.data.cover?.motif} />
 
     <ArticleToc headings={headings} variant="details" />
 
@@ -86,6 +80,6 @@ const shareUrl = new URL(`/articles/${post.id}/`, Astro.site).href
         </a>
       </div>
     </footer>
-    <ShareDialog id="share-article" url={shareUrl} title={post.data.title} description={post.data.description} image={post.data.cover?.image ?? post.data.cover?.photo} />
+    <ShareDialog id="share-article" url={shareUrl} title={post.data.title} description={post.data.description} image={post.data.cover?.photo} />
   </article>
 </div>

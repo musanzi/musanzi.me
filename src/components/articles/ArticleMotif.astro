@@ -1,0 +1,57 @@
+---
+interface Props {
+  name?: 'await' | 'year' | 'difference' | 'pipeline'
+  class?: string
+}
+
+const { name, class: className } = Astro.props
+const months = Array.from({ length: 12 }, (_, month) => month + 1)
+const dots = Array.from({ length: 28 }, (_, index) => index)
+---
+
+<div
+  class:list={[
+    '@container relative isolate grid aspect-video place-items-center overflow-hidden rounded-xl border border-neutral-800 bg-[#100f0e]',
+    className
+  ]}
+  aria-hidden="true">
+  <div class="absolute inset-0 -z-10 bg-[radial-gradient(70%_80%_at_50%_0%,rgb(255_255_255/0.08),transparent_75%)]"></div>
+  {name === 'await' && (
+    <p class="font-code text-[8cqw] leading-none font-medium text-neutral-500">
+      <span class="text-primary-400">await</span> data()
+    </p>
+  )}
+  {name === 'year' && (
+    <div class="grid w-[56%] grid-cols-6 gap-[2.4cqw]">
+      {months.map((month) => (
+        <span
+          class:list={[
+            'grid aspect-square place-items-center rounded-[1.4cqw] font-code text-[3.4cqw]',
+            month === 5 || month === 12 ? 'bg-primary-500 font-semibold text-surface' : 'border border-neutral-700 text-neutral-500'
+          ]}>
+          {month}
+        </span>
+      ))}
+    </div>
+  )}
+  {name === 'difference' && (
+    <div class="grid w-[58%] grid-cols-7 gap-[3.6cqw]">
+      {dots.map((dot) => (
+        <span class:list={['aspect-square rounded-full', dot === 18 ? 'scale-125 bg-primary-500' : 'bg-neutral-700']}></span>
+      ))}
+    </div>
+  )}
+  {name === 'pipeline' && (
+    <svg class="w-[76%]" viewBox="0 0 304 60" fill="none">
+      <path class="stroke-neutral-700" stroke-width="2" d="M20 30h34M74 30C96 30 100 10 122 10h52c22 0 26 20 48 20M74 30h148M74 30c22 0 26 20 48 20h52c22 0 26-20 48-20M242 30h22" />
+      <circle class="fill-surface stroke-neutral-500" stroke-width="2" cx="20" cy="30" r="9" />
+      <circle class="fill-surface stroke-neutral-500" stroke-width="2" cx="66" cy="30" r="9" />
+      <circle class="fill-neutral-600" cx="148" cy="10" r="7" />
+      <circle class="fill-neutral-600" cx="148" cy="30" r="7" />
+      <circle class="fill-neutral-600" cx="148" cy="50" r="7" />
+      <circle class="fill-surface stroke-neutral-500" stroke-width="2" cx="230" cy="30" r="9" />
+      <circle class="fill-primary-500" cx="280" cy="30" r="16" />
+      <path class="stroke-surface" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m273 30 5 5 9-10" />
+    </svg>
+  )}
+</div>

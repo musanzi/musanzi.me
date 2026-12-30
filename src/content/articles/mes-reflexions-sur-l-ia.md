@@ -8,10 +8,8 @@ tags:
   - Génie logiciel
   - Métier
 cover:
-  title: "Mes réflexions sur l'IA"
-  subtitle: 'Ce que je lui confie, et ce que je garde pour moi'
+  motif: 'await'
   photo: './images/mon-annee-2026/au-travail.jpg'
-  photoPosition: '50% 60%'
   socialCrop: 'attention'
 ---
 

@@ -1,5 +1,5 @@
 ---
-import Thumbnail from '../shared/Thumbnail.astro'
+import ArticleMotif from './ArticleMotif.astro'
 import { formatArticleDate, getReadingTime, type Article } from '../../lib/articles'
 
 interface Props {
@@ -15,14 +15,9 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3'
   <a
     class="group grid gap-4 py-6 sm:grid-cols-[13rem_1fr] sm:items-center sm:gap-6 md:grid-cols-[16rem_1fr] md:gap-8"
     href={`/articles/${post.id}`}>
-    <Thumbnail
+    <ArticleMotif
       class="transition-colors duration-200 group-hover:border-neutral-600"
-      title={post.data.cover?.title ?? post.data.title}
-      subtitle={post.data.cover?.subtitle}
-      image={post.data.cover?.image}
-      photo={post.data.cover?.photo}
-      photoPosition={post.data.cover?.photoPosition}
-      sizes="(min-width: 40rem) 8rem, 46vw" />
+      name={post.data.cover?.motif} />
     <div>
       <p class="flex flex-wrap items-center gap-x-2.5 font-code text-sm text-neutral-500">
         <time datetime={post.data.publishedAt.toISOString()}>{formatArticleDate(post.data.publishedAt)}</time>
