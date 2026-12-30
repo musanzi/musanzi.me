@@ -33,7 +33,7 @@ Produire plus n'est pas toujours synonyme de se compromettre sur la qualité. Ma
 
 C'est elle qui donne l'assurance de dire non quand un agent a tort, et qui permet de juger la qualité du résultat. Elle nous permet aussi d'être plus précis dans nos demandes, et d'avoir plus de contexte.
 
-D'ailleurs, dans tous mes emplois, on ne m'a jamais imposé ni une technologie ni un framework. On me pose le problème, et libre à moi de choisir l'outil. Ce n'est pas le code qui importe, c'est la solution au problème posé. Et pour trouver la bonne solution, il faut d'abord comprendre le problème.
+D'ailleurs, dans tous mes emplois, on ne m'a jamais imposé ni une technologie ni un framework. On me pose le problème, et libre à moi de choisir l'outil. Ce n'est pas le code qui importe, c'est la solution au problème posé.
 
 ## Les techniques, pour sortir de la moyenne
 
