@@ -1,6 +1,6 @@
 ---
 title: "Mes réflexions sur l'IA"
-description: "Quand tout le monde a accès aux mêmes outils, la différence vient des techniques, de l'expertise métier et de l'authenticité."
+description: "Quand tout le monde a accès aux mêmes outils, la différence vient de l'expertise métier et des techniques qu'on met en place."
 publishedAt: 2026-08-06
 author: 'Wilfried Musanzi'
 tags:
@@ -15,7 +15,7 @@ cover:
 
 Un médecin avec Claude n'est pas égal à un ingénieur logiciel avec Claude. Ils ont le même outil, mais pas la même expertise.
 
-Il n'y a aucun doute sur ce que l'intelligence artificielle peut faire. Mais quand tout le monde a accès aux mêmes outils, la différence vient d'ailleurs : des techniques qu'on met en place, de l'expertise métier et de l'authenticité.
+Il n'y a aucun doute sur ce que l'intelligence artificielle peut faire. Mais quand tout le monde a accès aux mêmes outils, la différence vient d'ailleurs : de l'expertise métier, des techniques qu'on met en place, et de l'authenticité, dont je parle dans [Rester pertinent en tant que développeur à l'ère de l'IA](/articles/rester-pertinent-a-l-ere-de-l-ia).
 
 ## Écrire du code à la main n'est plus viable
 
@@ -41,10 +41,4 @@ Quand on a tous le même outil, on a tendance à produire un résultat moyen, qu
 
 De mon côté, je me fais questionner par l'IA avant de coder, je lui donne une bonne base de code comme contexte, et je lui demande des preuves de son travail. J'explique tout ça dans [How I ship code I trust](/articles/how-i-ship-code-i-trust).
 
-## L'authenticité, ce que je garde pour moi
-
-Quels sont vos usages, et qu'est-ce que vous gardez pour vous ? Quelles sont les choses sur lesquelles vous voulez être le seul à décider, celles où vous voulez garder votre ton et votre personnalité ?
-
-Moi, je ne veux pas que l'IA écrive à ma place. Mes textes sont là pour partager une expérience, un vécu. C'est important que lorsqu'on me lit, on ressente ma personne, mon humeur, ma pensée. Pas juste un beau texte, mais un texte pensé par un humain.
-
-Et dans les groupes avec mes amis, je veux que mes amis me parlent, pas qu'ils parlent à une IA.
+Et vous, quels sont vos usages ?
