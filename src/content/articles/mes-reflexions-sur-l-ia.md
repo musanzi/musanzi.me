@@ -1,6 +1,6 @@
 ---
 title: "Mes réflexions sur l'IA"
-description: "Écrire du code à la main n'est plus viable. Mais quand tout le monde sait faire quelque chose, la vraie valeur devient l'authenticité."
+description: "Quand tout le monde a accès aux mêmes outils, la différence vient des techniques, de l'expertise métier et de l'authenticité."
 publishedAt: 2026-08-06
 author: 'Wilfried Musanzi'
 tags:
@@ -13,34 +13,38 @@ cover:
   socialCrop: 'attention'
 ---
 
-Avant, quand j'écrivais mon code manuellement, parfois je passais à côté d'un `await` et j'étais surpris que les données n'arrivent pas au front. Après une heure ou deux, je finissais par réaliser que oh tiens, c'était donc ça...
+Un médecin avec Claude n'est pas égal à un ingénieur logiciel avec Claude. Ils ont le même outil, mais pas la même expertise.
 
-Ce genre d'erreur, qu'un humain fait de manière involontaire, par fatigue ou par inattention, je ne me souviens pas avoir vu Claude ou Codex la faire. Dès que vous donnez à une IA le moyen de vérifier son propre travail, elle fait moins d'erreurs que moi quand j'écrivais du code à la main.
+Il n'y a aucun doute sur ce que l'intelligence artificielle peut faire. Mais quand tout le monde a accès aux mêmes outils, la différence vient d'ailleurs : des techniques qu'on met en place, de l'expertise métier et de l'authenticité.
 
 ## Écrire du code à la main n'est plus viable
 
-Autrefois, sans IA, je travaillais dans une boîte d'environ 10 personnes. On était deux développeurs : un dev front, et moi je faisais le back et un peu de DevOps. Aujourd'hui, moi seul avec Claude Code, je suis capable de livrer plus vite que nous deux réunis.
+L'IA a révolutionné tous les métiers, et celui de développeur logiciel a extrêmement changé.
 
-Donc économiquement, écrire du code à la main n'est plus viable. Les demandes du marché aussi, en termes de temps et de livrables, tiennent compte des outils à la disposition du développeur.
+Avant, je travaillais dans une boîte d'environ 10 personnes. On était deux développeurs : un dev front, et moi je faisais le back et un peu de DevOps. Aujourd'hui, moi seul avec Claude Code, je suis capable de livrer plus vite que nous deux réunis.
 
-D'un point de vue technique, l'IA en sait plus que moi, et c'est évident. Je ne parle pas forcément de la qualité du code, je parle du nombre de langages de programmation, des hooks, de la syntaxe...
+Et ce n'est pas qu'une question de vitesse. Quand j'écrivais mon code manuellement, parfois je passais à côté d'un `await` et j'étais surpris que les données n'arrivent pas au front. Après une heure ou deux, je finissais par réaliser que oh tiens, c'était donc ça... Ce genre d'erreur, qu'un humain fait par fatigue ou par inattention, je ne me souviens pas avoir vu Claude ou Codex la faire.
 
-## Ce qui reste mon travail
+Donc économiquement, écrire du code à la main n'est plus viable. Pour moi, dans tous les métiers, le gain de productivité est indéniable, et la hiérarchie le sait. Les demandes, en termes de temps et de livrables, tiennent compte des outils que nous avons à disposition.
 
-Dans tous mes emplois, on ne m'a jamais imposé ni une technologie ni un framework. On me pose le problème, et libre à moi de choisir l'outil. Pour mes boss, ce n'est pas le code qui importe, c'est la solution au problème posé.
+## L'expertise métier, pour garder la qualité
 
-L'IA écrit donc mon code, parce que mon métier a d'autres aspects plus intéressants. Je me concentre sur le produit lui-même et sur le design de l'application. Il n'y a pas un design parfait et standard : tout design est fonction de la nature et des besoins d'une application. On commence graduellement, puis on rajoute selon les besoins.
+Produire plus n'est pas toujours synonyme de se compromettre sur la qualité. Mais pour garder cette qualité, il faut miser sur l'expertise métier.
 
-Je ne relis plus tout le code, je relis de temps en temps. Mais j'ai choisi les frameworks, les librairies, l'organisation du code et des dossiers, et je m'assure que les choses sont aux bons endroits. Je m'assure que tout marche, que j'ai bien compris les besoins, je pousse la réflexion un peu plus loin, j'essaie d'anticiper.
+C'est elle qui donne l'assurance de dire non quand un agent a tort, et qui permet de juger la qualité du résultat. Elle nous permet aussi d'être plus précis dans nos demandes, et d'avoir plus de contexte.
 
-Si au final j'y mets mon nom, je me soucie de ce qui est fait et de ce qui sera envoyé. Et c'est satisfaisant d'entendre mon chef dire : « Wilfried, mais c'est cool ce que tu as fait. »
+D'ailleurs, dans tous mes emplois, on ne m'a jamais imposé ni une technologie ni un framework. On me pose le problème, et libre à moi de choisir l'outil. Ce n'est pas le code qui importe, c'est la solution au problème posé. Et pour trouver la bonne solution, il faut d'abord comprendre le problème.
 
-## Ce que je garde pour moi
+## Les techniques, pour sortir de la moyenne
 
-Pour moi, ce qui devient intéressant, c'est l'adoption. C'est à chacun de nous de choisir les choses pour lesquelles il veut garder son ton, sa personnalité, et surtout son humanité.
+Quand on a tous le même outil, on a tendance à produire un résultat moyen, qui ressemble à celui de tout le monde. Pour sortir de là, ça devient une question de technique et d'usage.
 
-Je ne veux pas que l'IA écrive à ma place, parce que finalement tout le monde peut le faire. Et quand tout le monde sait faire quelque chose, la vraie valeur devient l'authenticité.
+De mon côté, je me fais questionner par l'IA avant de coder, je lui donne une bonne base de code comme contexte, et je lui demande des preuves de son travail. J'explique tout ça dans [How I ship code I trust](/articles/how-i-ship-code-i-trust).
 
-Mes textes sont là pour partager une expérience, un vécu. C'est important que lorsqu'on me lit, on ressente ma personne, mon humeur, ma pensée. Pas juste un beau texte, mais un texte pensé par un humain.
+## L'authenticité, ce que je garde pour moi
+
+Quels sont vos usages, et qu'est-ce que vous gardez pour vous ? Quelles sont les choses sur lesquelles vous voulez être le seul à décider, celles où vous voulez garder votre ton et votre personnalité ?
+
+Moi, je ne veux pas que l'IA écrive à ma place. Mes textes sont là pour partager une expérience, un vécu. C'est important que lorsqu'on me lit, on ressente ma personne, mon humeur, ma pensée. Pas juste un beau texte, mais un texte pensé par un humain.
 
 Et dans les groupes avec mes amis, je veux que mes amis me parlent, pas qu'ils parlent à une IA.
