@@ -39,6 +39,6 @@ D'ailleurs, dans tous mes emplois, on ne m'a jamais imposé ni une technologie n
 
 Quand on a tous le même outil, on a tendance à produire un résultat moyen, qui ressemble à celui de tout le monde. Pour sortir de là, ça devient une question de technique et d'usage.
 
-De mon côté, je me fais questionner par l'IA avant de coder, je lui donne une bonne base de code comme contexte, et je lui demande des preuves de son travail. J'explique tout ça dans [How I ship code I trust](/articles/how-i-ship-code-i-trust).
+C'est à vous de choisir comment vous utilisez l'outil. Quelles sont les choses pour lesquelles vous voulez être le seul à décider ? Dans quel aspect de votre travail voulez-vous qu'on vous retrouve, en termes de goût, de personnalité et de ton ?
 
-Et vous, quels sont vos usages ?
+Dans mon contexte, voici les techniques que j'ai mises en place pour livrer des logiciels de qualité avec Claude Code (je ne code plus, je Claude, mdr...) : [How I ship code I trust](/articles/how-i-ship-code-i-trust).
