@@ -1,7 +1,5 @@
 @import 'tailwindcss';
 
-@custom-variant light (&:where([data-theme='light'], [data-theme='light'] *));
-
 @theme {
   --font-googleSans: 'Google Sans', sans-serif;
   --font-code: 'Google Sans Code', ui-monospace, monospace;
@@ -20,8 +18,6 @@
   --color-surface: #181715;
   --color-card: #23211e;
   --color-card-raised: #302d29;
-  --color-motif: #100f0e;
-  --color-motif-glow: rgb(255 255 255 / 0.08);
 }
 
 @utility page-shell {
@@ -56,29 +52,6 @@
     caret-color: var(--color-primary-400);
   }
 
-  :root[data-theme='light'] {
-    color-scheme: light;
-    --color-surface: #faf8f5;
-    --color-card: #ffffff;
-    --color-card-raised: #f1ede7;
-    --color-motif: #f1ede7;
-    --color-motif-glow: rgb(255 255 255 / 0.9);
-    --color-neutral-50: #141311;
-    --color-neutral-100: #211f1c;
-    --color-neutral-200: #2e2b27;
-    --color-neutral-300: #433f39;
-    --color-neutral-400: #57524b;
-    --color-neutral-500: #6b655d;
-    --color-neutral-600: #a8a198;
-    --color-neutral-700: #d3ccc2;
-    --color-neutral-800: #e5e0d8;
-    --color-neutral-900: #ffffff;
-    --color-neutral-950: #f6f3ee;
-    --color-primary-300: #9f3519;
-    --color-primary-400: #c23d17;
-    --color-primary-500: #ee5522;
-  }
-
   body {
     @apply bg-surface font-googleSans text-neutral-300 antialiased;
   }
@@ -93,46 +66,6 @@
     outline-offset: 3px;
     border-radius: 0.375rem;
   }
-}
-
-[data-theme-switching]::view-transition-old(root),
-[data-theme-switching]::view-transition-new(root) {
-  animation: none;
-  mix-blend-mode: normal;
-}
-
-[data-theme-switching] :not(.theme-icon, .theme-icon *) {
-  transition: none !important;
-}
-
-.theme-icon-core,
-.theme-icon-shadow,
-.theme-icon-rays {
-  transform-origin: 12px 12px;
-  transition:
-    transform 0.6s cubic-bezier(0.34, 1.4, 0.64, 1),
-    opacity 0.3s ease;
-}
-
-.theme-icon-core {
-  transform: scale(0.5);
-}
-
-.theme-icon-shadow {
-  transform: translate(12px, -12px);
-}
-
-[data-theme='light'] .theme-icon-core {
-  transform: rotate(0deg) scale(1);
-}
-
-[data-theme='light'] .theme-icon-shadow {
-  transform: translate(0, 0);
-}
-
-[data-theme='light'] .theme-icon-rays {
-  transform: rotate(90deg) scale(0);
-  opacity: 0;
 }
 
 @keyframes portrait-reveal {
@@ -152,10 +85,6 @@
 
   .portrait-reveal {
     animation: none;
-  }
-
-  .theme-icon * {
-    transition: none;
   }
 }
 
