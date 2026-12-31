@@ -43,10 +43,12 @@ Ensuite, pour les gros changements, `implement-spec` donne les tickets à des so
 
 Enfin, je fais une pull request avec le skill `pr`, où l'agent est censé produire des preuves de son travail. Souvent, il y met des captures d'écran de ses tests.
 
-## Avant de fusionner
+## L'agent travaille dans mon cadre
 
-C'est là que je reprends la main. Je relis la pull request avec ses preuves, je regarde le lint et le typecheck, et je teste l'application de manière fonctionnelle.
+L'agent travaille dans un cadre que j'ai établi, avec des librairies que je choisis soigneusement. Et dans les étapes précédentes, on s'est mis d'accord sur la fonctionnalité ou la modification à faire. Si le plan reflète une compréhension commune entre Claude et moi, on sait tous les deux à peu près exactement à quoi s'attendre en sortie, de manière fonctionnelle.
 
-Et je fais aussi tester l'application à mes collègues.
+Ensuite viennent les vérifications : les tests, le lint et le typecheck. Dans la PR, Claude inclut des captures d'écran, et je prends le soin de tester moi-même l'application de manière fonctionnelle. Enfin, avant de fusionner, une pipeline CI/CD évite de déployer une app cassée.
 
-Je ne relis donc pas chaque ligne, mais je sais ce qu'on a décidé, pourquoi on l'a décidé, et j'ai vu que ça marche. C'est comme ça que je livre du code en lequel j'ai confiance.
+Mais le vrai gain, c'est que l'agent travaille dans un environnement soigneusement choisi. Certaines règles d'écriture du code y sont évidentes, d'autres sont documentées, comme les bornes d'un module ou la façon dont les modules interagissent entre eux.
+
+Au final, j'ai un produit fonctionnel et un code cohérent et bien organisé.
