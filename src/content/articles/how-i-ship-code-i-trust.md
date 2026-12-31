@@ -51,4 +51,4 @@ Ensuite viennent les vérifications : les tests, le lint et le typecheck. Dans l
 
 Mais le vrai gain, c'est que l'agent travaille dans un environnement soigneusement choisi. Certaines règles d'écriture du code y sont évidentes, d'autres sont documentées, comme les bornes d'un module ou la façon dont les modules interagissent entre eux.
 
-Au final, j'ai un produit fonctionnel et un code cohérent et bien organisé.
+Au final, j'ai un produit fonctionnel et un code cohérent et bien organisé. Je n'ai donc pas écrit le code, mais je sais où il se trouve et pourquoi il existe, et je suis sûr qu'il fait ce pour quoi il a été écrit.
