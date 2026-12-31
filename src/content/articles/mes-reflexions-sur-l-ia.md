@@ -15,9 +15,11 @@ cover:
 
 Il n'y a aucun doute sur ce que l'intelligence artificielle peut faire. Mais quand tout le monde a accès aux mêmes outils, et que ces outils deviennent de plus en plus capables de faire plus de tâches correctement, la différence vient d'ailleurs : de l'expertise métier et des techniques qu'on met en place.
 
-## Écrire du code à la main n'est plus viable
+## L'impact de l'intelligence artificielle
 
 L'IA révolutionne beaucoup de métiers, pas tous. Mais celui de développeur logiciel a extrêmement changé.
+
+### Écrire du code à la main n'est plus économiquement viable
 
 Avant, je travaillais dans une boîte d'environ 10 personnes. On était deux développeurs : un dev front, et moi je faisais le back et un peu de DevOps. Aujourd'hui, moi seul avec Claude Code, je suis capable de livrer plus vite que nous deux réunis.
 
