@@ -1,6 +1,6 @@
 ---
 title: 'How I ship code I trust'
-description: "Comment je fais pour livrer du code en lequel j'ai confiance ? Voici mes techniques de développement agentique."
+description: "Je ne code plus, je Claude. Alors comment je fais pour livrer un code en lequel j'ai confiance ?"
 publishedAt: 2026-12-29
 author: 'Wilfried Musanzi'
 tags:
