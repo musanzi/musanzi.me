@@ -1,6 +1,6 @@
 ---
 title: "Mes réflexions sur l'IA"
-description: "Quand tout le monde a accès aux mêmes outils, la différence vient de l'expertise métier et des techniques qu'on met en place."
+description: "L'intelligence artificielle est une réelle révolution, le nier n'y change rien. Alors qu'est-ce que j'en pense ?"
 publishedAt: 2026-08-06
 author: 'Wilfried Musanzi'
 tags:
@@ -13,21 +13,21 @@ cover:
   socialCrop: 'attention'
 ---
 
-Un médecin avec Claude n'est pas égal à un ingénieur logiciel avec Claude. Ils ont le même outil, mais pas la même expertise.
-
-Il n'y a aucun doute sur ce que l'intelligence artificielle peut faire. Mais quand tout le monde a accès aux mêmes outils, la différence vient d'ailleurs : de l'expertise métier, des techniques qu'on met en place, et de l'authenticité, dont je parle dans [Rester pertinent en tant que développeur à l'ère de l'IA](/articles/rester-pertinent-a-l-ere-de-l-ia).
+Il n'y a aucun doute sur ce que l'intelligence artificielle peut faire. Mais quand tout le monde a accès aux mêmes outils, et que ces outils deviennent de plus en plus capables de faire plus de tâches correctement, la différence vient d'ailleurs : de l'expertise métier et des techniques qu'on met en place.
 
 ## Écrire du code à la main n'est plus viable
 
-L'IA a révolutionné tous les métiers, et celui de développeur logiciel a extrêmement changé.
+L'IA révolutionne beaucoup de métiers, pas tous. Mais celui de développeur logiciel a extrêmement changé.
 
 Avant, je travaillais dans une boîte d'environ 10 personnes. On était deux développeurs : un dev front, et moi je faisais le back et un peu de DevOps. Aujourd'hui, moi seul avec Claude Code, je suis capable de livrer plus vite que nous deux réunis.
 
 Et ce n'est pas qu'une question de vitesse. Quand j'écrivais mon code manuellement, parfois je passais à côté d'un `await` et j'étais surpris que les données n'arrivent pas au front. Après une heure ou deux, je finissais par réaliser que oh tiens, c'était donc ça... Ce genre d'erreur, qu'un humain fait par fatigue ou par inattention, je ne me souviens pas avoir vu Claude ou Codex la faire.
 
-Donc économiquement, écrire du code à la main n'est plus viable. Pour moi, dans tous les métiers, le gain de productivité est indéniable, et la hiérarchie le sait. Les demandes, en termes de temps et de livrables, tiennent compte des outils que nous avons à disposition.
+Donc économiquement, écrire du code à la main n'est plus viable. Pour moi, dans beaucoup de métiers, le gain de productivité est indéniable, et la hiérarchie le sait. Les demandes, en termes de temps et de livrables, tiennent compte des outils que nous avons à disposition.
 
 ## L'expertise métier, pour garder la qualité
+
+Un médecin avec Claude n'est pas égal à un ingénieur logiciel avec Claude. Ils ont le même outil, mais pas la même expertise.
 
 Produire plus n'est pas toujours synonyme de se compromettre sur la qualité. Mais pour garder cette qualité, il faut miser sur l'expertise métier.
 
